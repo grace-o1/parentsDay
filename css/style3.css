@@ -1,0 +1,78 @@
+body {
+    background: #ffd3d3;
+}
+
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #000;
+    background: #fff;
+}
+
+.img2 {
+    margin-top: 450px;
+    margin-left: 200px;
+    width: 500px;
+    height: 400px;
+}
+
+.grid-container {
+    position: absolute;
+    top: 10%;
+    left: 25%;
+    /* aspect-ratio: 1; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* transform-origin: center; */
+    gap: 20px;
+}
+
+.grid-item img {
+    width: 300px;
+    height: 250px;
+    background: #ffc6c6;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 3px 5px 5px rgba(0, 0, 0, 0.5);
+}
+
+.item-1 img:hover {
+    cursor: pointer;
+    width: 600px;
+    height: 400px;
+    transition: all 0.3s ease-in-out;
+}
+
+.item-2 img:hover {
+    cursor: pointer;
+    width: 600px;
+    height: 500px;
+    transition: all 0.3s ease-in-out;
+}
+
+.item-3 img:hover {
+    cursor: pointer;
+    width: 600px;
+    height: 700px;
+    transition: all 0.3s ease-in-out;
+}
+.item-4 img:hover {
+    cursor: pointer;
+    width: 600px;
+    height: 700px;
+    transition: all 0.3s ease-in-out;
+}
+.item-5 img:hover {
+    cursor: pointer;
+    width: 600px;
+    height: 700px;
+    transition: all 0.3s ease-in-out;
+}
+.item-6 img:hover {
+    cursor: pointer;
+    width: 600px;
+    height: 500px;
+    transition: all 0.3s ease-in-out;
+}
